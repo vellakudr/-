@@ -1,14 +1,19 @@
-# Исследование пользовательского трафика, конверсии и результативности рекламных кампаний
-Выполнила: Кудрявцева Валентина, группа ПМ26-3
-Учебная дисциплина: Практикум по программированию
+This directory includes a few sample datasets to get you started.
 
-О проекте
-В рамках проекта проводится анализ пользовательской активности на основе данных о посещениях сайта и регистрациях, полученных через API. Рассматривается период с 1 марта по 1 сентября 2023 года. Дополнительно исследуется результативность пяти рекламных кампаний с учетом данных о расходах на продвижение, представленных в файле ads.csv.
+*   `california_housing_data*.csv` is California housing data from the 1990 US
+    Census; more information is available at:
+    https://docs.google.com/document/d/e/2PACX-1vRhYtsvc5eOR2FWNCwaBiKL6suIOrxJig8LcSBbmCbyYsayia_DvPOOBlXZ4CAlQ5nlDD8kTaIDRwrN/pub
 
-Состав проекта
-charts_project.ipynb — рабочий Jupyter Notebook, в котором выполняется загрузка и предварительная обработка информации, удаление ботов и повторяющихся записей, вычисление основных показателей и создание визуализаций.
-ads.csv — таблица с информацией о затратах на рекламные кампании.
-conversion.json — файл с ежедневными показателями посещаемости, количеством регистраций и уровнем конверсии для трех платформ: Web, Android и iOS.
-ads.json — набор обобщенных данных о ежедневном трафике, рекламных кампаниях и связанных с ними расходах.
-charts/ — папка, содержащая девять графиков в формате PNG, дополненных числовыми значениями.
-Kudryavtseva_Valentina_PM26-3_Analytics_Project.pptx — презентация, в которой представлены результаты исследования и основные аналитические выводы.
+*   `mnist_*.csv` is a small sample of the
+    [MNIST database](https://en.wikipedia.org/wiki/MNIST_database), which is
+    described at: http://yann.lecun.com/exdb/mnist/
+
+*   `anscombe.json` contains a copy of
+    [Anscombe's quartet](https://en.wikipedia.org/wiki/Anscombe%27s_quartet); it
+    was originally described in
+
+    Anscombe, F. J. (1973). 'Graphs in Statistical Analysis'. American
+    Statistician. 27 (1): 17-21. JSTOR 2682899.
+
+    and our copy was prepared by the
+    [vega_datasets library](https://github.com/altair-viz/vega_datasets/blob/4f67bdaad10f45e3549984e17e1b3088c731503d/vega_datasets/_data/anscombe.json).
